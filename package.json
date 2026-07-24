@@ -1,0 +1,14 @@
+{
+  "name": "mongoose-nodejs-vs-mongodb",
+  "version": "1.0.0",
+  "description": "Checkpoint: handling and managing a MongoDB database with Mongoose",
+  "main": "myApp.js",
+  "scripts": {
+    "start": "node myApp.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "mongodb": "^6.8.0",
+    "mongoose": "^8.5.1"
+  }
+}
